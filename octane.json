@@ -216,5 +216,30 @@
       "Skardu": 399.0,
       "Thatta": 399.0
     }
+  },
+  {
+    "date": "2026-12-08",
+    "unit": "PKR/litre",
+    "prices": {
+      "Karachi": 385.0,
+      "Lahore": 385.0,
+      "Rawalpindi": 385.0,
+      "Faisalabad": 385.0,
+      "Jhelum": 388.0,
+      "Peshawar": 388.0,
+      "Bahawalpur": 394.0,
+      "Sukkur": 394.0,
+      "Multan": 385.0,
+      "Gujranwala": 385.0,
+      "Hyderabad": 388.0,
+      "Sahiwal": 388.0,
+      "D.I Khan": 385.0,
+      "Gilgit": 405.0,
+      "Gawadar": 394.0,
+      "Abbottabad": 385.0,
+      "Quetta": 405.0,
+      "Skardu": 385.0,
+      "Thatta": 385.0
+    }
   }
 ]
