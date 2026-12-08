@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-08T20:27:07+05:00",
+  "updated": "2026-12-09T02:28:25+05:00",
   "fuel": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "petrol": 315.0,
-    "diesel": 341.0,
+    "diesel": 337.0,
     "kerosene": 260.0,
     "ldo": 209.25
   },
   "usd_pkr": 276.17,
   "gold": {
-    "usd_oz": 3773.72,
-    "pkr_tola": 390821
+    "usd_oz": 3757.2,
+    "pkr_tola": 389110
   },
   "silver": {
-    "usd_oz": 45.08,
-    "pkr_tola": 4669
+    "usd_oz": 45.09,
+    "pkr_tola": 4670
   }
 }
