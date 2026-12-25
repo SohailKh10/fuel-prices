@@ -1,13 +1,568 @@
 {
- "generated_at": "2026-12-25T19:04:10Z",
- "count": 777,
+ "generated_at": "2026-12-25T23:24:00Z",
+ "count": 776,
  "items": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-25T23:21:36Z",
+   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+   "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+   "source": "The Guardian",
+   "published": "2026-12-25T23:15:48Z",
+   "summary": "Updates from the Boxing Day Test at the MCG Play starts at 10.30am local/12.30pm NZDT Get our newsletter The Spin | Get in touch on email New Zealand confirm their moves: Rae…",
+   "cat": "sports",
+   "cats": [
+    "sports"
+   ],
+   "lang": "en",
+   "region": "world",
+   "sub": "cricket"
+  },
+  {
+   "id": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+   "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+   "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T23:08:46Z",
+   "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.skysports.com/nfl/news/12040/13627423/nfl-chicago-bears-beat-green-bay-packers-on-christmas-day-to-clinch-playoff-spot-after-dandre-swift-double",
+   "title": "Bears beat Packers to clinch NFL playoff spot on Christmas Day",
+   "url": "https://www.skysports.com/nfl/news/12040/13627423/nfl-chicago-bears-beat-green-bay-packers-on-christmas-day-to-clinch-playoff-spot-after-dandre-swift-double",
+   "source": "Sky Sports",
+   "published": "2026-12-25T23:00:00Z",
+   "summary": "D'Andre Swift rushed for two touchdowns in the second half as Chicago held off Jordan Love and the Green Bay Packers for a 21-19 victory that clinched a playoff spot for the Bears…",
+   "cat": "sports",
+   "cats": [
+    "sports"
+   ],
+   "lang": "en",
+   "region": "world",
+   "sub": "other"
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "source": "The Guardian",
+   "published": "2026-12-25T22:54:57Z",
+   "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.arabnews.pk/world/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-in-us-politics-3011093",
+   "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity in US politics",
+   "url": "https://www.arabnews.pk/world/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-in-us-politics-3011093",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T22:41:06Z",
+   "summary": "From Congress to statehouses, governorships and mayors’ offices, recently elected Democrats are bringing an unprecedented array of religious and spiritual traditions to American…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.arabnews.pk/middle-east/israel-pm-says-will-reinstate-regular-briefings-for-opposition-head-3011092",
+   "title": "Israel PM says will reinstate regular briefings for opposition head",
+   "url": "https://www.arabnews.pk/middle-east/israel-pm-says-will-reinstate-regular-briefings-for-opposition-head-3011092",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T22:31:46Z",
+   "summary": "Israeli Prime Minister Gadi Eisenkot announced on Friday that he was reinstating the practice of regularly briefing the head of the opposition, currently his predecessor Benjamin…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+   "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+   "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+   "source": "The Guardian",
+   "published": "2026-12-25T22:30:05Z",
+   "summary": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to…",
+   "cat": "sports",
+   "cats": [
+    "sports"
+   ],
+   "lang": "en",
+   "region": "world",
+   "sub": "football"
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+   "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+   "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+   "source": "The Guardian",
+   "published": "2026-12-25T22:30:04Z",
+   "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at…",
+   "cat": "sports",
+   "cats": [
+    "sports"
+   ],
+   "lang": "en",
+   "region": "world",
+   "sub": "football"
+  },
+  {
+   "id": "https://www.arabnews.pk/middle-east/in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-years-of-dispossession-3011091",
+   "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
+   "url": "https://www.arabnews.pk/middle-east/in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-years-of-dispossession-3011091",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T22:23:38Z",
+   "summary": "AL-QUNIYAH, Syria: More than 100 worshippers filed into the stone church in the Syrian village of Al-Quniyah Friday for Christmas morning Mass among white columns decked out with…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.arabnews.pk/world/why-is-sheikh-hasinas-planned-return-to-bangladesh-contentious-3011090",
+   "title": "Why is Sheikh Hasina’s planned return to Bangladesh contentious?",
+   "url": "https://www.arabnews.pk/world/why-is-sheikh-hasinas-planned-return-to-bangladesh-contentious-3011090",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T22:13:39Z",
+   "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on Monday through a land border crossing with India, more than two years after fleeing to New Delhi following…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T22:13:39Z",
+   "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+   "title": "World’s Largest Wind Farm Begins Operations in North Sea",
+   "url": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+   "source": "OilPrice.com",
+   "published": "2026-12-25T22:00:00Z",
+   "summary": "The blades have started turning on the world’s largest wind farm, located about 74 miles off England’s Norfolk coast. First power was generated from the Hornsea 3 offshore wind…",
+   "cat": "fuel",
+   "cats": [
+    "fuel"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+   "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T21:58:09Z",
+   "summary": "",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+   "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+   "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+   "source": "The Guardian",
+   "published": "2026-12-25T21:54:32Z",
+   "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+   "source": "Cointelegraph",
+   "published": "2026-12-25T21:50:46Z",
+   "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+   "cat": "crypto",
+   "cats": [
+    "crypto"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.arabnews.pk/saudi-arabia/saudi-arabia-condemns-drone-attacks-on-kuwait-3011089",
+   "title": "Saudi Arabia condemns drone attacks on Kuwait",
+   "url": "https://www.arabnews.pk/saudi-arabia/saudi-arabia-condemns-drone-attacks-on-kuwait-3011089",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T21:42:29Z",
+   "summary": "Saudi Arabia condemned on Friday drone attacks on Kuwait launched by armed groups from Iraqi territory, warning that they threatened the security of the wider region. The Saudi…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
+   "title": "Swift’s second-half double lifts Bears past Packers to clinch playoff berth",
+   "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
+   "source": "The Guardian",
+   "published": "2026-12-25T21:34:43Z",
+   "summary": "Chicago hold off Green Bay 21-19 at Soldier Field Bears reach playoffs for second successive season Packers slip to 8-7 despite two Jordan Love TDs D’Andre Swift rushed for two…",
+   "cat": "sports",
+   "cats": [
+    "sports"
+   ],
+   "lang": "en",
+   "region": "world",
+   "sub": "other"
+  },
+  {
+   "id": "https://www.arabnews.pk/world/finland-says-airspace-violated-suspects-russian-military-aircraft-3011088",
+   "title": "Finland says airspace violated, suspects Russian military aircraft",
+   "url": "https://www.arabnews.pk/world/finland-says-airspace-violated-suspects-russian-military-aircraft-3011088",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T21:15:58Z",
+   "summary": "Finland’s defense ministry reported a suspected Russian military aircraft violated its airspace over the Gulf of Finland. This comes shortly after Finland intercepted an object…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-25T21:15:05Z",
+   "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.arabnews.pk/world/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention-3011087",
+   "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
+   "url": "https://www.arabnews.pk/world/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention-3011087",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T21:08:20Z",
+   "summary": "Trinidad and Tobago has decided to withdraw its diplomatic staff from Cuba due to worries about a possible US military intervention. The US supports the decision, while Cuba…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.arabnews.pk/world/man-accused-of-throwing-twin-babies-out-of-window-in-paris-suburb-to-face-judge-3011086",
+   "title": "Man accused of throwing twin babies out of window in Paris suburb to face judge",
+   "url": "https://www.arabnews.pk/world/man-accused-of-throwing-twin-babies-out-of-window-in-paris-suburb-to-face-judge-3011086",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T20:56:24Z",
+   "summary": "A man accused of throwing twin infants out of a window, killing one and critically injuring the other, is set to appear before a judge.",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+   "title": "UK homeless remain on streets despite PM’s festive pledge",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T20:56:10Z",
+   "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+   "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T20:51:52Z",
+   "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.arabnews.pk/sport/wembanyama-has-41-points-to-lead-spurs-past-knicks-in-christmas-nba-finals-rematch-3011085",
+   "title": "Wembanyama has 41 points to lead Spurs past Knicks in Christmas NBA Finals rematch",
+   "url": "https://www.arabnews.pk/sport/wembanyama-has-41-points-to-lead-spurs-past-knicks-in-christmas-nba-finals-rematch-3011085",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T20:45:52Z",
+   "summary": "Victor Wembanyama scored 41 points and grabbed 13 rebounds to help the San Antonio Spurs edge the New York Knicks 93-91 in a Christmas rematch of the NBA Finals.",
+   "cat": "sports",
+   "cats": [
+    "sports"
+   ],
+   "lang": "en",
+   "region": "pk",
+   "sub": "other"
+  },
+  {
+   "id": "https://www.arabnews.pk/saudi-arabia/jeddah-initiative-brings-arabic-language-community-and-well-being-together-3011084",
+   "title": "Jeddah initiative brings Arabic language, community and well-being together",
+   "url": "https://www.arabnews.pk/saudi-arabia/jeddah-initiative-brings-arabic-language-community-and-well-being-together-3011084",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T20:34:55Z",
+   "summary": "A Jeddah-based initiative recently took Arabic beyond the classroom, combining cultural engagement with physical activity and conversations about mental well-being. Organized by…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.arabnews.pk/saudi-arabia/taif-university-ranks-33rd-in-2026-listing-3011083",
+   "title": "Taif University ranks 33rd in 2026 listing",
+   "url": "https://www.arabnews.pk/saudi-arabia/taif-university-ranks-33rd-in-2026-listing-3011083",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T20:34:27Z",
+   "summary": "Taif University ranked 33rd among 274 universities from 20 Arab countries and seventh nationally among 18 Saudi universities in the Arab Ranking for Universities 2026, issued by…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.arabnews.pk/saudi-arabia/al-jouf-residents-come-out-to-view-supermoon-3011082",
+   "title": "Al-Jouf residents come out to view supermoon",
+   "url": "https://www.arabnews.pk/saudi-arabia/al-jouf-residents-come-out-to-view-supermoon-3011082",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T20:34:27Z",
+   "summary": "The supermoon drew residents of Al-Jouf region to open areas, farms, parks and public spaces on Wednesday and Thursday evenings to enjoy the winter air and catch a glimpse of the…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.arabnews.pk/saudi-arabia/camel-club-qiddiya-ink-deal-to-support-orphans-3011081",
+   "title": "Camel Club, Qiddiya ink deal to support orphans",
+   "url": "https://www.arabnews.pk/saudi-arabia/camel-club-qiddiya-ink-deal-to-support-orphans-3011081",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T20:34:15Z",
+   "summary": "The Camel Club and Qiddiya Investment Company signed an agreement to sponsor a social responsibility program supporting orphans and children of martyrs. The initiative drew strong…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.arabnews.pk/sport/visa-executive-working-at-fifa-world-cup-says-hotel-wont-pay-for-losing-100000-in-jewelry-3011080",
+   "title": "Visa executive working at FIFA World Cup says hotel won’t pay for losing $100,000 in jewelry",
+   "url": "https://www.arabnews.pk/sport/visa-executive-working-at-fifa-world-cup-says-hotel-wont-pay-for-losing-100000-in-jewelry-3011080",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T20:30:08Z",
+   "summary": "Emily McCall has filed a lawsuit against Marriott for losing $100,000 in jewelry during hotel renovations. She demands the return of the jewelry or compensation for its value.",
+   "cat": "sports",
+   "cats": [
+    "sports",
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk",
+   "sub": "football"
+  },
+  {
+   "id": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T20:18:38Z",
+   "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T20:12:52Z",
+   "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+   "title": "New York governor extends moratorium on datacenters until end of 2027",
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+   "source": "The Guardian",
+   "published": "2026-12-25T20:12:36Z",
+   "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
+   "title": "Wembanyama scores 41 as Spurs edge Knicks while Celtics rout Heat on Christmas Day",
+   "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
+   "source": "The Guardian",
+   "published": "2026-12-25T20:12:19Z",
+   "summary": "Spurs win 93-91 in rematch of June’s NBA finals Defending champs below .500 after fourth straight loss Celtics thrash Heat by 46 for 11th straight league win Victor Wembanyama had…",
+   "cat": "sports",
+   "cats": [
+    "sports"
+   ],
+   "lang": "en",
+   "region": "world",
+   "sub": "other"
+  },
+  {
+   "id": "https://www.arabnews.pk/middle-east/syrias-polio-vaccination-drive-targets-35-million-children-3011079",
+   "title": "Syria’s polio vaccination drive targets 3.5 million children",
+   "url": "https://www.arabnews.pk/middle-east/syrias-polio-vaccination-drive-targets-35-million-children-3011079",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T20:07:05Z",
+   "summary": "Syria’s Ministry of Health will launch a nationwide polio vaccination campaign on Jan. 3, 2027, targeting more than 3.5 million children as part of efforts to contain a polio…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+   "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+   "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+   "source": "OilPrice.com",
+   "published": "2026-12-25T20:00:00Z",
+   "summary": "Nigeria is steadily expanding its oil and gas production while also pursuing long-term ambitions to develop its renewable energy capacity to support a green transition. The…",
+   "cat": "fuel",
+   "cats": [
+    "fuel"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.arabnews.pk/world/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-to-blame-russia-3011078",
+   "title": "Serbia’s presidential frontrunner says blast cause unknown, too soon to blame Russia",
+   "url": "https://www.arabnews.pk/world/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-to-blame-russia-3011078",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T19:46:09Z",
+   "summary": "Radomir Saicic, the Serbian chemistry professor widely favored to be elected his country’s president in two days, said on Friday the cause of a deadly blast at an explosives…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T19:45:43Z",
+   "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.arabnews.pk/middle-east/2026-year-in-review-how-political-and-security-obstacles-have-complicated-trumps-peace-plan-for-gaza-3011077",
+   "title": "2026 Year in Review: How political and security obstacles have complicated Trump’s peace plan for Gaza",
+   "url": "https://www.arabnews.pk/middle-east/2026-year-in-review-how-political-and-security-obstacles-have-complicated-trumps-peace-plan-for-gaza-3011077",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T19:41:50Z",
+   "summary": "It is almost a year since US President Donald Trump formally established the Board of Peace, an international organization that, according to its charter, “seeks to promote…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
   {
    "id": "https://www.dawn.com/news/2053739/govt-withdraws-al-jazeeras-operating-permission-over-regulatory-non-compliance",
    "title": "Govt withdraws Al Jazeera's operating permission over regulatory non-compliance",
    "url": "https://www.dawn.com/news/2053739/govt-withdraws-al-jazeeras-operating-permission-over-regulatory-non-compliance",
    "source": "Dawn",
-   "published": "2026-12-25T19:02:33Z",
+   "published": "2026-12-25T19:32:38Z",
    "summary": "The federal government has withdrawn the permission granted to Al Jazeera , a Qatari media network, to operate in the country for failing to meet regulatory requirements, it…",
    "cat": "affairs",
    "cats": [
@@ -17,12 +572,110 @@
    "region": "pk"
   },
   {
+   "id": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-25T19:26:38Z",
+   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.arabnews.pk/world/boko-haram-attack-in-chad-kills-patrolling-soldiers-3011076",
+   "title": "Boko Haram attack in Chad kills patrolling soldiers",
+   "url": "https://www.arabnews.pk/world/boko-haram-attack-in-chad-kills-patrolling-soldiers-3011076",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T19:25:13Z",
+   "summary": "Boko Haram militant fighters killed several Chadian soldiers on patrol and wounded many more in the Lake Chad region near Niger, military officials said Friday. One official…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+   "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+   "source": "The Guardian",
+   "published": "2026-12-25T19:15:56Z",
+   "summary": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+   "title": "Israeli strikes leave widespread destruction across Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T19:15:44Z",
+   "summary": "",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://www.arabnews.pk/world/pro-unification-opposition-agrees-to-form-northern-cyprus-government-3011075",
+   "title": "Pro-unification opposition agrees to form Northern Cyprus government",
+   "url": "https://www.arabnews.pk/world/pro-unification-opposition-agrees-to-form-northern-cyprus-government-3011075",
+   "source": "Arab News Pakistan",
+   "published": "2026-12-25T19:14:31Z",
+   "summary": "Parties in Northern Cyprus advocating for reunification have formed a new government after recent elections. The move involves the center-left Republican Turkish Party allying…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+   "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+   "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T19:12:43Z",
+   "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
    "id": "https://www.arabnews.pk/saudi-arabia/coalition-disavows-facebook-account-claiming-affiliation-with-its-forces-in-yemen-3011074",
    "title": "Coalition disavows Facebook account claiming affiliation with its forces in Yemen",
    "url": "https://www.arabnews.pk/saudi-arabia/coalition-disavows-facebook-account-claiming-affiliation-with-its-forces-in-yemen-3011074",
    "source": "Arab News Pakistan",
    "published": "2026-12-25T18:59:56Z",
    "summary": "The Coalition to Restore Legitimacy in Yemen on Friday denied any affiliation with a Facebook account claiming to be an official portal for its forces. The coalition clarified in…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
+   "id": "https://propakistani.pk/2026/12/25/motorway-police-shares-sector-commander-contact-numbers-amid-fog-closures/",
+   "title": "Motorway Police Shares Sector Commander Contact Numbers Amid Fog Closures",
+   "url": "https://propakistani.pk/2026/12/25/motorway-police-shares-sector-commander-contact-numbers-amid-fog-closures/",
+   "source": "ProPakistani",
+   "published": "2026-12-25T18:59:24Z",
+   "summary": "The National Highways and Motorway Police (NHMP) Central Region has issued direct contact numbers for Sector Commanders across major motorways … Read More The post Motorway Police…",
    "cat": "affairs",
    "cats": [
     "affairs"
@@ -73,12 +726,42 @@
    "region": "pk"
   },
   {
+   "id": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+   "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-25T18:45:31Z",
+   "summary": "",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world"
+  },
+  {
+   "id": "https://sports.ndtv.com/cricket/rcb-star-shreyanka-patil-slams-5-sixes-in-5-balls-makes-womens-cricket-history-in-indias-elite-tournament-31-runs-in-over-12512437",
+   "title": "RCB Star Shreyanka Patil Shatters World Record, Scripts Cricket History After 5 Sixes In 5 Balls",
+   "url": "https://sports.ndtv.com/cricket/rcb-star-shreyanka-patil-slams-5-sixes-in-5-balls-makes-womens-cricket-history-in-indias-elite-tournament-31-runs-in-over-12512437",
+   "source": "NDTV Sports",
+   "published": "2026-12-25T18:38:47Z",
+   "summary": "India, RCB and Karnataka all-rounder Shreyanka Patil put up a batting show in the Senior Women's One-Day Trophy match against Tripura as she slammed five sixes off five balls in…",
+   "cat": "sports",
+   "cats": [
+    "sports",
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "world",
+   "sub": "cricket"
+  },
+  {
    "id": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
    "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
    "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-12-25T18:23:08Z",
-   "summary": "This is a breaking news story.",
+   "summary": "Authorities had previously tightened controls for international media outlets.",
    "cat": "affairs",
    "cats": [
     "affairs"
@@ -218,11 +901,11 @@
   },
   {
    "id": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-   "title": "Air attack kills two at Yemen fuel port",
+   "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
    "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
    "source": "Al Jazeera",
    "published": "2026-12-25T17:51:58Z",
-   "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+   "summary": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
    "cat": "fuel",
    "cats": [
     "fuel"
@@ -259,20 +942,6 @@
    "region": "pk"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-25T17:30:13Z",
-   "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
-  },
-  {
    "id": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
    "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
    "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
@@ -302,22 +971,6 @@
    "region": "pk"
   },
   {
-   "id": "https://sports.ndtv.com/cricket/rcb-star-shreyanka-patil-slams-5-sixes-in-5-balls-makes-womens-cricket-history-in-indias-elite-tournament-31-runs-in-over-12512437",
-   "title": "RCB Star Shreyanka Patil Shatters World Record, Scripts Cricket History After 5 Sixes In 5 Balls",
-   "url": "https://sports.ndtv.com/cricket/rcb-star-shreyanka-patil-slams-5-sixes-in-5-balls-makes-womens-cricket-history-in-indias-elite-tournament-31-runs-in-over-12512437",
-   "source": "NDTV Sports",
-   "published": "2026-12-25T17:19:42Z",
-   "summary": "India, RCB and Karnataka all-rounder Shreyanka Patil put up a batting show in the Senior Women's One-Day Trophy match against Tripura as she slammed five sixes off five balls in…",
-   "cat": "sports",
-   "cats": [
-    "sports",
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world",
-   "sub": "cricket"
-  },
-  {
    "id": "https://www.arabnews.pk/world/russian-government-says-new-equipment-at-oil-plants-will-boost-fuel-supply-3011065",
    "title": "Russian government says new equipment at oil plants will boost fuel supply",
    "url": "https://www.arabnews.pk/world/russian-government-says-new-equipment-at-oil-plants-will-boost-fuel-supply-3011065",
@@ -331,20 +984,6 @@
    ],
    "lang": "en",
    "region": "pk"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-25T17:00:53Z",
-   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
   },
   {
    "id": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
@@ -493,6 +1132,20 @@
    "sub": "cricket"
   },
   {
+   "id": "https://tribune.com.pk/story/2647468/mushahid-announces-allama-iqbal-forums-across-pakistan-ahead-of-150th-birth-anniversary",
+   "title": "Mushahid announces Allama Iqbal forums across Pakistan ahead of 150th birth anniversary",
+   "url": "https://tribune.com.pk/story/2647468/mushahid-announces-allama-iqbal-forums-across-pakistan-ahead-of-150th-birth-anniversary",
+   "source": "The Express Tribune",
+   "published": "2026-12-25T16:33:56Z",
+   "summary": "Senator says Pakistan will mark 2027 as Year of Allama Iqbal, with nationwide events for his 150th birth anniversary",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "en",
+   "region": "pk"
+  },
+  {
    "id": "https://www.arabnews.pk/world/at-least-five-workers-killed-in-coal-mine-explosion-in-indias-meghalaya-local-media-reported-3011062",
    "title": "At least five workers killed in coal mine explosion in India’s Meghalaya, local media reported",
    "url": "https://www.arabnews.pk/world/at-least-five-workers-killed-in-coal-mine-explosion-in-indias-meghalaya-local-media-reported-3011062",
@@ -637,6 +1290,21 @@
    "region": "world"
   },
   {
+   "id": "https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing",
+   "title": "Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing",
+   "url": "https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing",
+   "source": "The Guardian",
+   "published": "2026-12-25T16:00:56Z",
+   "summary": "Fast-moving storms and waves mean ripped sails, bent masts and new adherents seeking a unique challenge Offshore racing on the open ocean is deemed among the biggest challenges in…",
+   "cat": "sports",
+   "cats": [
+    "sports"
+   ],
+   "lang": "en",
+   "region": "world",
+   "sub": "other"
+  },
+  {
    "id": "https://www.arabnews.pk/middle-east/tunisia-court-cuts-ex-anti-graft-chiefs-jail-term-to-6-years-3011060",
    "title": "Tunisia court cuts ex-anti-graft chief’s jail term to 6 years",
    "url": "https://www.arabnews.pk/middle-east/tunisia-court-cuts-ex-anti-graft-chiefs-jail-term-to-6-years-3011060",
@@ -665,6 +1333,90 @@
    "region": "pk"
   },
   {
+   "id": "https://www.express.pk/story/2851189/suna-hai-kal-raat-mar-gaya-woh-2851189",
+   "title": "سنا ہے کل رات مر گیا وہ",
+   "url": "https://www.express.pk/story/2851189/suna-hai-kal-raat-mar-gaya-woh-2851189",
+   "source": "Express Urdu",
+   "published": "2026-12-25T15:51:36Z",
+   "summary": "سدا رہے اس کا نام پیارا سنا ہے کل رات مر گیا وہ",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "ur",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.express.pk/story/2851188/gandum-ki-daramad-ke-liye-dollars-2851188",
+   "title": "گندم کی درآمد کے لیے ڈالرز",
+   "url": "https://www.express.pk/story/2851188/gandum-ki-daramad-ke-liye-dollars-2851188",
+   "source": "Express Urdu",
+   "published": "2026-12-25T15:51:35Z",
+   "summary": "اس مرتبہ شاید بوڑھے کسان نے اپنے کھیت کی طرف دیکھا ہوگا، پھر اپنے ہاتھوں کی لکیروں کو دیکھا جس نے نصف صدی سے اس ملک کے لیے گندم اگایا",
+   "cat": "currency",
+   "cats": [
+    "currency"
+   ],
+   "lang": "ur",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.express.pk/story/2851187/thappar-se-nahi-pyar-se-dar-lagta-hai-2851187",
+   "title": "تھپڑ سے نہیں پیار سے ڈر لگتا ہے",
+   "url": "https://www.express.pk/story/2851187/thappar-se-nahi-pyar-se-dar-lagta-hai-2851187",
+   "source": "Express Urdu",
+   "published": "2026-12-25T15:51:35Z",
+   "summary": "صوبے کتنے ہونے چاہئیں ؟ کم ، زیادہ یا ون یونٹ کی طرح دو سے بھی کام چل سکتا ہے۔",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "ur",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.express.pk/story/2851186/60-baras-baad-wirasati-jaidad-ka-faisla-2851186",
+   "title": "60 برس بعد وراثتی جائیداد کا فیصلہ",
+   "url": "https://www.express.pk/story/2851186/60-baras-baad-wirasati-jaidad-ka-faisla-2851186",
+   "source": "Express Urdu",
+   "published": "2026-12-25T15:51:34Z",
+   "summary": "ایک اخباری خبر کے مطابق عدالت نے ایک ساٹھ برس پرانا وراثتی جائیداد کا کیس نمٹا دیا اور یہ بھی قرار دیا کہ سنی سنائی باتوں پر وراثتی حق ثابت نہیں ہو سکتا",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "ur",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.express.pk/story/2851185/zikr-munir-niazi-ka-2851185",
+   "title": "ذکر منیر نیازی کا",
+   "url": "https://www.express.pk/story/2851185/zikr-munir-niazi-ka-2851185",
+   "source": "Express Urdu",
+   "published": "2026-12-25T15:51:34Z",
+   "summary": "کجھ اونج وی راہواں اوکھیاں سن کجھ گل وچ غم دا طوق وی سی کجھ شہر دے لوک وی ظالم سن کجھ سانوں مرن دا شوق وی سی",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "ur",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.express.pk/story/2851184/kuch-sach-kuch-talkh-2851184",
+   "title": "کچھ سچ ،کچھ تلخ",
+   "url": "https://www.express.pk/story/2851184/kuch-sach-kuch-talkh-2851184",
+   "source": "Express Urdu",
+   "published": "2026-12-25T15:51:33Z",
+   "summary": "دسمبر کا اختتام ہے یہ مہینہ سال بھر کی تھکن اکٹھا کر دیتا ہے جسے موسم کی سردی کچھ اور بھی بوجھل کر دیتی ہے",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "ur",
+   "region": "pk"
+  },
+  {
    "id": "https://www.arabnews.pk/world/japan-defense-minister-admits-communication-failures-as-army-death-scandal-widens-3011059",
    "title": "Japan defense minister admits communication failures as army death scandal widens",
    "url": "https://www.arabnews.pk/world/japan-defense-minister-admits-communication-failures-as-army-death-scandal-widens-3011059",
@@ -685,6 +1437,20 @@
    "source": "BBC Urdu",
    "published": "2026-12-25T15:47:33Z",
    "summary": "این آر سی کے فیس بک پر جمعے کی صبح سے ہی اس تقریب اور ریلی کی تصاویر اور ویڈیوز شیئر کی جا رہی تھیں، جن میں شرکا نے بانی پاکستان محمد علی جناح، سابق وزیرِ اعظم بیگم خالدہ ضیا اور…",
+   "cat": "affairs",
+   "cats": [
+    "affairs"
+   ],
+   "lang": "ur",
+   "region": "pk"
+  },
+  {
+   "id": "https://www.express.pk/story/2851183/bara-saniha-aur-sarhad-paar-sazishein-2851183",
+   "title": "باڑہ سانحہ اورسرحد پار سازشیں",
+   "url": "https://www.express.pk/story/2851183/bara-saniha-aur-sarhad-paar-sazishein-2851183",
+   "source": "Express Urdu",
+   "published": "2026-12-25T15:45:38Z",
+   "summary": "نمازِ جنازہ کا اجتماع انسانی رشتوں کی آخری گواہی، اجتماعی غم کی مشترکہ تصویر اور زندگی کی بے ثباتی کا خاموش اعتراف ہوتا ہے۔",
    "cat": "affairs",
    "cats": [
     "affairs"
@@ -751,17 +1517,17 @@
    "region": "world"
   },
   {
-   "id": "https://www.arabnews.pk/world/nato-says-it-will-strengthen-defenses-after-finland-airspace-violation-3011057",
-   "title": "NATO says it will strengthen defenses after Finland airspace violation",
-   "url": "https://www.arabnews.pk/world/nato-says-it-will-strengthen-defenses-after-finland-airspace-violation-3011057",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-25T15:26:56Z",
-   "summary": "NATO stands in full solidarity with member nation Finland and will continue to strengthen its eastern defenses, the organization’s secretary general said after Finland reported…",
+   "id": "https://www.express.pk/story/2851182/syed-mushahid-hussain-ka-2027-ko-allama-iqbal-saal-manane-ka-ailan-2851182",
+   "title": "کرنل امجد حسین سید کو تمغۂ جناح سے نواز دیا گیا",
+   "url": "https://www.express.pk/story/2851182/syed-mushahid-hussain-ka-2027-ko-allama-iqbal-saal-manane-ka-ailan-2851182",
+   "source": "Express Urdu",
+   "published": "2026-12-25T15:30:51Z",
+   "summary": "قائداعظم محمد علی جناحؒ کی 150ویں سالگرہ کے موقع پر ”تمغہ جناح“ سے نوازا گیا۔",
    "cat": "affairs",
    "cats": [
     "affairs"
    ],
-   "lang": "en",
+   "lang": "ur",
    "region": "pk"
   },
   {
@@ -811,20 +1577,6 @@
    "sub": "cricket"
   },
   {
-   "id": "https://www.arabnews.pk/world/king-charles-leads-royal-family-to-christmas-church-service-without-flu-hit-camilla-3011056",
-   "title": "King Charles leads royal family to Christmas church service without flu-hit Camilla",
-   "url": "https://www.arabnews.pk/world/king-charles-leads-royal-family-to-christmas-church-service-without-flu-hit-camilla-3011056",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-25T15:18:56Z",
-   "summary": "SANDRINGHAM, England: Britain’s King Charles led his son Prince William, daughter-in-law Princess Kate and their three children to the royal family’s traditional Christmas Day…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
    "id": "https://sports.ndtv.com/cricket/hardik-pandya-suffering-from-performance-demons-comeback-delayed-despite-100-physical-fitness-report-12512302",
    "title": "Hardik Pandya Not Mentally Ready To Play, \"Performance Demons Need Exorcism\": Report",
    "url": "https://sports.ndtv.com/cricket/hardik-pandya-suffering-from-performance-demons-comeback-delayed-despite-100-physical-fitness-report-12512302",
@@ -853,20 +1605,6 @@
    ],
    "lang": "en",
    "region": "world"
-  },
-  {
-   "id": "https://www.bbc.com/urdu/articles/cwm22e0vg811o?at_medium=RSS&at_campaign=rss",
-   "title": "باڑہ خودکش حملے میں ہلاک ہونے والے نوجوانوں کی شناخت کی دردناک کہانیاں: ’ہم صرف اس بات پر مطمئن ہیں کہ ہمیں میت مل گئی‘",
-   "url": "https://www.bbc.com/urdu/articles/cwm22e0vg811o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Urdu",
-   "published": "2026-12-25T15:11:31Z",
-   "summary": "صوبہ خیبرپختونخوا کے علاقے برقمبر خیل میں ہونے والے خودکش حملے میں ہلاک ہونے والوں کے اہلخانہ کے لیے اپنے پیاروں کی موت کی خبر ملنا ہی تکلیف دہ نہیں تھا بلکہ بعض خاندانوں کو اپنے…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "ur",
-   "region": "pk"
   },
   {
    "id": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
@@ -984,48 +1722,6 @@
    "region": "world"
   },
   {
-   "id": "https://www.arabnews.pk/world/ugandan-ex-army-chief-freed-from-detention-political-party-3011055",
-   "title": "Ugandan ex-army chief freed from detention: political party",
-   "url": "https://www.arabnews.pk/world/ugandan-ex-army-chief-freed-from-detention-political-party-3011055",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-25T14:55:38Z",
-   "summary": "Uganda’s former army chief and opposition leader who was arrested earlier this month on charges of subversion has been released, his political party said Friday. Gregory Mugisha…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
-   "id": "https://propakistani.pk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-despite-death-sentence/",
-   "title": "Sheikh Hasina to Return to Bangladesh Despite Death Sentence",
-   "url": "https://propakistani.pk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-despite-death-sentence/",
-   "source": "ProPakistani",
-   "published": "2026-12-25T14:54:35Z",
-   "summary": "Former Bangladesh prime minister Sheikh Hasina will return home from exile in India on Monday, her party announced on Friday. … Read More The post Sheikh Hasina to Return to…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.arabnews.pk/world/thai-airways-appoints-first-female-ceo-3011054",
-   "title": "Thai Airways appoints first female CEO",
-   "url": "https://www.arabnews.pk/world/thai-airways-appoints-first-female-ceo-3011054",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-25T14:50:24Z",
-   "summary": "Thai Airways has appointed aviation business chief Varangkana Luerojvong as its first female chief executive officer, effective February 1, 2027, the airline said in a statement…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
    "id": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
    "title": "South Africa bank on T20I pedigree to challenge strong India",
    "url": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
@@ -1040,20 +1736,6 @@
    "lang": "en",
    "region": "world",
    "sub": "cricket"
-  },
-  {
-   "id": "https://www.dawn.com/news/2053718/president-pm-praise-christian-communitys-contributions-to-pakistans-development-in-christmas-messages",
-   "title": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages",
-   "url": "https://www.dawn.com/news/2053718/president-pm-praise-christian-communitys-contributions-to-pakistans-development-in-christmas-messages",
-   "source": "Dawn",
-   "published": "2026-12-25T14:39:43Z",
-   "summary": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday praised the contributions of the Christian community in Pakistan and stressed religious equality and freedom…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
   },
   {
    "id": "https://www.brecorder.com/news/40455312/uae-markets-subdued-as-us-interest-rate-expectations-weigh",
@@ -1098,34 +1780,6 @@
    "region": "world"
   },
   {
-   "id": "https://www.brecorder.com/news/40455311/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
-   "title": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
-   "url": "https://www.brecorder.com/news/40455311/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
-   "source": "Business Recorder",
-   "published": "2026-12-25T14:27:26Z",
-   "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on December 28 through a land port on the India-Bangladesh border after more than two years in exile, her…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.arabnews.pk/middle-east/israel-says-soldier-likely-killed-by-israeli-strikes-after-abducted-by-hamas-3011053",
-   "title": "Israel says soldier likely killed by Israeli strikes after abducted by Hamas",
-   "url": "https://www.arabnews.pk/middle-east/israel-says-soldier-likely-killed-by-israeli-strikes-after-abducted-by-hamas-3011053",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-25T14:26:51Z",
-   "summary": "Israel’s army said Friday that Staff Sgt. Tamir Nimrodi was likely killed by an airstrike two days after he was abducted in the Oct. 7 Hamas attacks while he was being held in a…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
    "id": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
    "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
    "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
@@ -1138,20 +1792,6 @@
    ],
    "lang": "en",
    "region": "world"
-  },
-  {
-   "id": "https://www.independenturdu.com/node/189366",
-   "title": "خیبر دھماکہ، خوراک سے زیادہ امن چاہیے: لواحقین",
-   "url": "https://www.independenturdu.com/node/189366",
-   "source": "Independent Urdu",
-   "published": "2026-12-25T14:23:16Z",
-   "summary": "ضلع خیبر کے علاقے برقمبر خیل میں جمعرات کو ایک جنازے کے دوران ہونے والے خودکش دھماکے نے مقامی آبادی میں شدید خوف و ہراس پیدا کر دیا ہے۔ دھماکے کے بعد علاقے کے لوگوں نے حکومت سے…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "ur",
-   "region": "pk"
   },
   {
    "id": "https://www.dawn.com/news/2053731/bangladesh-ex-pm-hasina-to-return-home-via-land-border-on-monday-party",
@@ -1180,20 +1820,6 @@
    ],
    "lang": "en",
    "region": "world"
-  },
-  {
-   "id": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
-   "title": "Communications minister expresses concern over disruptions caused by dense fog on motorways",
-   "url": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
-   "source": "Dawn",
-   "published": "2026-12-25T14:08:13Z",
-   "summary": "Federal Minister for Communications Abdul Aleem Khan on Friday expressed concern over the difficulties faced by citizens due to dense fog on motorways, urging the public to avoid…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -1268,20 +1894,6 @@
    "region": "world"
   },
   {
-   "id": "https://www.arabnews.pk/world/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout-3011052",
-   "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
-   "url": "https://www.arabnews.pk/world/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout-3011052",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-25T13:59:34Z",
-   "summary": "A crowd crush in Calabar, Nigeria, resulted in 19 deaths and several injuries following misinformation about a Christmas food distribution. Authorities are verifying the death…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
    "id": "https://sports.ndtv.com/cricket/south-africa-have-a-history-dale-steyn-makes-bold-prediction-on-test-series-against-england-12512224",
    "title": "\"South Africa Have A History\": Dale Steyn Makes Bold Prediction On England Test Series",
    "url": "https://sports.ndtv.com/cricket/south-africa-have-a-history-dale-steyn-makes-bold-prediction-on-test-series-against-england-12512224",
@@ -1295,62 +1907,6 @@
    "lang": "en",
    "region": "world",
    "sub": "cricket"
-  },
-  {
-   "id": "https://www.express.pk/story/2851177/rs-100-dispute-man-shot-dead-by-shopkeeper-2851177",
-   "title": "کراچی؛ 100 روپے پر تنازع، دکاندار کی فائرنگ سے شہری جاں بحق",
-   "url": "https://www.express.pk/story/2851177/rs-100-dispute-man-shot-dead-by-shopkeeper-2851177",
-   "source": "Express Urdu",
-   "published": "2026-12-25T13:49:39Z",
-   "summary": "مقتول اور ملزم ایک ہی گلی کے رہائشی ہیں، ملزم موقع سے فرار ہوگیا ہے، ایس ایچ او اورنگی طفیل",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "ur",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.arabnews.pk/middle-east/us-senators-urge-israeli-pm-to-lift-medical-evacuation-ban-on-palestinians-3011051",
-   "title": "US senators urge Israeli PM to lift medical evacuation ban on Palestinians",
-   "url": "https://www.arabnews.pk/middle-east/us-senators-urge-israeli-pm-to-lift-medical-evacuation-ban-on-palestinians-3011051",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-25T13:47:41Z",
-   "summary": "More than 20 Democratic senators in the US have called on Israeli Prime Minister Gadi Eisenkot to lift a ban that prevents critically ill Palestinians from receiving care at…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.dawn.com/news/2053697/on-quaids-150th-birth-anniversary-rulers-pledge-to-demonstrate-practical-commitment-to-his-ideals",
-   "title": "On Quaid’s 150th birth anniversary, rulers pledge to demonstrate practical commitment to his ideals",
-   "url": "https://www.dawn.com/news/2053697/on-quaids-150th-birth-anniversary-rulers-pledge-to-demonstrate-practical-commitment-to-his-ideals",
-   "source": "Dawn",
-   "published": "2026-12-25T13:45:29Z",
-   "summary": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday paid tribute to the nation’s founder Quaid-i-Azam Muhammad Ali Jinnah as the country marked his 150th birth…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.dawn.com/news/2053638/jinnah-at-150",
-   "title": "Jinnah at 150",
-   "url": "https://www.dawn.com/news/2053638/jinnah-at-150",
-   "source": "Dawn",
-   "published": "2026-12-25T13:34:33Z",
-   "summary": "A GREAT constitutional expert, Quaid-i-Azam Mohammad Ali Jinnah stunned the world when he won perhaps the most significant case in history — Pakistan. Our founder waged a struggle…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
   },
   {
    "id": "https://cointelegraph.com/news/what-happened-in-crypto-today",
@@ -1408,62 +1964,6 @@
    ],
    "lang": "en",
    "region": "world"
-  },
-  {
-   "id": "https://www.arabnews.pk/pakistan/pakistan-closes-al-jazeeras-office-over-failure-to-obtain-necessary-approval-to-continue-operating-3011050",
-   "title": "Pakistan closes Al Jazeera’s office over failure to obtain ‘necessary approval’ to continue operating",
-   "url": "https://www.arabnews.pk/pakistan/pakistan-closes-al-jazeeras-office-over-failure-to-obtain-necessary-approval-to-continue-operating-3011050",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-25T13:22:57Z",
-   "summary": "The Pakistani government ordered closure of the Islamabad office of Qatari broadcaster Al Jazeera for failing to obtain “necessary approval,” Pakistan’s Board of Investment (BoI)…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.express.pk/story/2851176/al-jazeeras-calling-terrorists-fighters-is-condemnable-and-unacceptable-says-attauallah-tarar-2851176",
-   "title": "الجزیرہ کا دہشتگردوں کو فائٹرز کہنا قابل مذمت اور ناقابل قبول ہے، عطااللہ تارڑ",
-   "url": "https://www.express.pk/story/2851176/al-jazeeras-calling-terrorists-fighters-is-condemnable-and-unacceptable-says-attauallah-tarar-2851176",
-   "source": "Express Urdu",
-   "published": "2026-12-25T13:13:11Z",
-   "summary": "الجزیرہ قانونی تقاضے پورے کیے بغیر پاکستان میں اپنا دفتر نہیں چلا سکتا، وفاقی وزیر اطلاعات و نشریات",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "ur",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.express.pk/story/2851175/ancient-2000-year-old-stone-2851175",
-   "title": "برطانوی: مسافر کے پاس سے ’شیاطین کے بادشاہ‘ کا قدیم مجسمہ برآمد",
-   "url": "https://www.express.pk/story/2851175/ancient-2000-year-old-stone-2851175",
-   "source": "Express Urdu",
-   "published": "2026-12-25T13:11:21Z",
-   "summary": "ماہرین کے مطابق یہ مجسمہ 800 سے 500 قبل مسیح کے دور کا ہے",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "ur",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.arabnews.pk/saudi-arabia/sdaia-enhances-efforts-to-raise-awareness-on-unlawful-personal-data-use-3011049",
-   "title": "SDAIA enhances efforts to raise awareness on unlawful personal data use",
-   "url": "https://www.arabnews.pk/saudi-arabia/sdaia-enhances-efforts-to-raise-awareness-on-unlawful-personal-data-use-3011049",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-25T13:10:48Z",
-   "summary": "The Saudi Data and Artificial Intelligence Authority has launched a campaign to raise awareness about the Personal Data Protection Law and its regulations, focusing on the rights…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
   },
   {
    "id": "https://sports.ndtv.com/cricket/knows-his-game-parthiv-patel-reveals-what-makes-ishan-kishan-so-dangerous-12511629",
@@ -1525,48 +2025,6 @@
    "region": "world"
   },
   {
-   "id": "https://www.arabnews.pk/middle-east/dawn-of-yemen-combat-missions-continue-against-houthis-3011048",
-   "title": "‘Dawn of Yemen’ combat missions continue against Houthis",
-   "url": "https://www.arabnews.pk/middle-east/dawn-of-yemen-combat-missions-continue-against-houthis-3011048",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-25T12:56:45Z",
-   "summary": "Yemeni government troops are actively engaged in combat missions against the Houthis as part of the 'Dawn of Yemen' operation, targeting various fronts including Taiz and Marib.…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.express.pk/story/2851174/record-holder-dies-2851174",
-   "title": "جنوبی افریقا کے نوجوان کھلاڑی اچانک انتقال کر گئے",
-   "url": "https://www.express.pk/story/2851174/record-holder-dies-2851174",
-   "source": "Express Urdu",
-   "published": "2026-12-25T12:51:55Z",
-   "summary": "جمعے کے روز خاندان کی جانب سے انتقال کی تصدیق کی گئی",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "ur",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.express.pk/story/2851173/two-terrorists-killed-during-a-police-encounter-in-bannu-2851173",
-   "title": "بنوں میں پولیس مقابلے کے دوران دو دہشت گرد ہلاک",
-   "url": "https://www.express.pk/story/2851173/two-terrorists-killed-during-a-police-encounter-in-bannu-2851173",
-   "source": "Express Urdu",
-   "published": "2026-12-25T12:51:32Z",
-   "summary": "پولیس سرچ پارٹی پر دوران آپریشن خارجی کمانڈر حمید عرف میدل کے گھر سے فائرنگ کی گئی جس پر پولیس نے جوابی فائرنگ کی تو دو دہشت گرد مارے گئے",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "ur",
-   "region": "pk"
-  },
-  {
    "id": "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS",
    "title": "'Probably more resilience and character' - Latham reflects on 100-Test journey",
    "url": "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS",
@@ -1594,76 +2052,6 @@
    ],
    "lang": "en",
    "region": "world"
-  },
-  {
-   "id": "https://www.express.pk/story/2851172/sheikh-hasina-returning-to-bangladesh-through-land-rout-from-india-new-date-announced-2851172",
-   "title": "شیخ حسینہ کی زمینی راستے بھارت سے بنگلہ دیش واپسی کی نئی تاریخ کا اعلان",
-   "url": "https://www.express.pk/story/2851172/sheikh-hasina-returning-to-bangladesh-through-land-rout-from-india-new-date-announced-2851172",
-   "source": "Express Urdu",
-   "published": "2026-12-25T12:37:56Z",
-   "summary": "عوامی لیگ نے اپنے رہنماؤں، کارکنوں اور حامیوں کو شیخ حسینہ کی بحفاظت واپسی یقینی بنانے کے لیے جمع ہونے کی اپیل کی ہے",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "ur",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.brecorder.com/news/40455304/pm-shehbaz-pledges-to-mobilise-all-national-resources-to-empower-youth",
-   "title": "PM Shehbaz pledges to mobilise all national resources to empower youth",
-   "url": "https://www.brecorder.com/news/40455304/pm-shehbaz-pledges-to-mobilise-all-national-resources-to-empower-youth",
-   "source": "Business Recorder",
-   "published": "2026-12-25T12:35:45Z",
-   "summary": "Prime Minister Shehbaz Sharif on Friday reaffirmed his government’s commitment to mobilising all available national resources to empower Pakistan’s youth, describing them as the…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.arabnews.pk/world/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile-3011047",
-   "title": "Finnish president says downed object was likely a Russian cruise missile",
-   "url": "https://www.arabnews.pk/world/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile-3011047",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-25T12:32:46Z",
-   "summary": "Finnish President Alexander Stubb announced that an object shot down in Finnish airspace was likely a Russian cruise missile, possibly a Kh-101. The incident is not considered a…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.arabnews.pk/world/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile-3011047",
-   "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
-   "url": "https://www.arabnews.pk/world/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile-3011047",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-25T12:32:46Z",
-   "summary": "Finnish President Alexander Stubb announced that an object shot down in Finnish airspace was likely a Russian cruise missile, possibly a Kh-101. The incident is not considered a…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
-  },
-  {
-   "id": "https://www.dawn.com/news/2053720/in-pictures-churches-across-pakistan-mark-christmas-with-special-services",
-   "title": "In pictures: Churches across Pakistan mark Christmas with special services",
-   "url": "https://www.dawn.com/news/2053720/in-pictures-churches-across-pakistan-mark-christmas-with-special-services",
-   "source": "Dawn",
-   "published": "2026-12-25T12:30:10Z",
-   "summary": "Christians across the country are celebrating Christmas, which marks the birth of Jesus Christ, with services being held at churches and cathedrals.",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "pk"
   },
   {
    "id": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
@@ -1813,20 +2201,6 @@
    "sub": "cricket"
   },
   {
-   "id": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-   "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-   "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-   "source": "The Guardian",
-   "published": "2026-12-25T11:58:39Z",
-   "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
-  },
-  {
    "id": "https://sports.ndtv.com/cricket/the-back-is-fine-ishan-kishan-provides-injury-update-after-match-winning-82-against-sri-lanka-12511177",
    "title": "Ishan Kishan Provides Injury Update After Match-Winning 82 Against Sri Lanka",
    "url": "https://sports.ndtv.com/cricket/the-back-is-fine-ishan-kishan-provides-injury-update-after-match-winning-82-against-sri-lanka-12511177",
@@ -1974,20 +2348,6 @@
    "region": "world"
   },
   {
-   "id": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-   "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T10:48:41Z",
-   "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
-  },
-  {
    "id": "https://sports.ndtv.com/cricket/ishan-kishans-cheeky-christmas-post-after-indias-2nd-t20i-win-over-sri-lanka-goes-viral-12511939",
    "title": "Ishan Kishan's Cheeky Christmas Post After India's 2nd T20I Win Over Sri Lanka Goes Viral",
    "url": "https://sports.ndtv.com/cricket/ishan-kishans-cheeky-christmas-post-after-indias-2nd-t20i-win-over-sri-lanka-goes-viral-12511939",
@@ -2019,20 +2379,6 @@
    "sub": "other"
   },
   {
-   "id": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-   "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T10:37:24Z",
-   "summary": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
-  },
-  {
    "id": "https://www.brecorder.com/news/40455305/shorter-psl-season-family-time-lure-marsh-away-from-ipl",
    "title": "Shorter PSL season, family time lure Marsh away from IPL",
    "url": "https://www.brecorder.com/news/40455305/shorter-psl-season-family-time-lure-marsh-away-from-ipl",
@@ -2060,20 +2406,6 @@
    ],
    "lang": "en",
    "region": "pk"
-  },
-  {
-   "id": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T10:04:12Z",
-   "summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
   },
   {
    "id": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
@@ -2135,34 +2467,6 @@
    "lang": "ur",
    "region": "pk",
    "sub": "cricket"
-  },
-  {
-   "id": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-   "title": "Israel finds its military most likely killed captive soldier in Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T09:54:06Z",
-   "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
-  },
-  {
-   "id": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-   "title": "Several UK festive swims cancelled over new water safety guidelines",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-   "source": "The Guardian",
-   "published": "2026-12-25T09:45:58Z",
-   "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
   },
   {
    "id": "https://www.arabnews.pk/sport/from-waseems-5-in-a-row-to-zubairs-stunning-catch-uae-talent-shines-in-dp-world-ilt20-season-5-3011033",
@@ -2285,20 +2589,6 @@
    "sub": "cricket"
   },
   {
-   "id": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-   "title": "The language of Jesus, on the lips of Syria’s children",
-   "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T09:28:42Z",
-   "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
-  },
-  {
    "id": "https://www.skysports.com/watch/video/13627357/highlights-jake-paul-suffers-huge-ko-loss-on-return-to-the-ring",
    "title": "Highlights: Jake Paul suffers HUGE KO loss on return to the ring!",
    "url": "https://www.skysports.com/watch/video/13627357/highlights-jake-paul-suffers-huge-ko-loss-on-return-to-the-ring",
@@ -2338,22 +2628,6 @@
    "summary": "Jamie Smith is likely to slot back into the XI at No. 3 while Jordon Cox will keep the gloves and stay at No. 7 for the second Test",
    "cat": "sports",
    "cats": [
-    "sports"
-   ],
-   "lang": "en",
-   "region": "world",
-   "sub": "cricket"
-  },
-  {
-   "id": "https://sports.ndtv.com/cricket/icing-on-the-cake-shreyas-iyer-reacts-as-india-win-historic-2-000th-international-match-12511310",
-   "title": "\"Icing On The Cake\": Shreyas Iyer Reacts As India Win Historic 2,000th International Match",
-   "url": "https://sports.ndtv.com/cricket/icing-on-the-cake-shreyas-iyer-reacts-as-india-win-historic-2-000th-international-match-12511310",
-   "source": "NDTV Sports",
-   "published": "2026-12-25T09:23:29Z",
-   "summary": "Indian cricket added another feather to its illustrious cap when the T20I team took the field for the 2000th international match against Sri Lanka at Barabati Stadium.",
-   "cat": "affairs",
-   "cats": [
-    "affairs",
     "sports"
    ],
    "lang": "en",
@@ -2423,20 +2697,6 @@
    "sub": "cricket"
   },
   {
-   "id": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-   "title": "Syrians celebrate Christmas amid instability",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T09:00:52Z",
-   "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
-  },
-  {
    "id": "https://www.skysports.com/cricket/news/12040/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day",
    "title": "Archer 'up for the challenge' of new bowling role",
    "url": "https://www.skysports.com/cricket/news/12040/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day",
@@ -2466,76 +2726,6 @@
    "lang": "en",
    "region": "pk",
    "sub": "cricket"
-  },
-  {
-   "id": "https://www.dawn.com/news/2053708/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say",
-   "title": "Several people injured in strikes on Ukraine's Zaporizhzhia, authorities say",
-   "url": "https://www.dawn.com/news/2053708/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say",
-   "source": "Dawn",
-   "published": "2026-12-25T08:59:34Z",
-   "summary": "Several people were injured in drone, artillery and a missile strike in Ukraine’s south over the past 24 hours, regional officials said on Friday, the final day of the first…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
-  },
-  {
-   "id": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T08:54:51Z",
-   "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-   "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-   "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-   "source": "The Guardian",
-   "published": "2026-12-25T08:50:57Z",
-   "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one…",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
-  },
-  {
-   "id": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-   "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T08:49:21Z",
-   "summary": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
-  },
-  {
-   "id": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-   "title": "A Christmas of grief for Venezuela families six months after earthquake",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T08:46:24Z",
-   "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
-   "cat": "affairs",
-   "cats": [
-    "affairs"
-   ],
-   "lang": "en",
-   "region": "world"
   },
   {
    "id": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
@@ -3590,11 +3780,11 @@
   },
   {
    "id": "https://www.theguardian.com/sport/2026/dec/25/australia-make-four-changes-for-boxing-day-test-with-pat-cummins-back-as-captain",
-   "title": "Australia make four changes for Boxing Day Test, with Pat Cummins back as captain",
+   "title": "Australia make four changes for Boxing Day Test with Pat Cummins back as captain",
    "url": "https://www.theguardian.com/sport/2026/dec/25/australia-make-four-changes-for-boxing-day-test-with-pat-cummins-back-as-captain",
    "source": "The Guardian",
    "published": "2026-12-25T00:06:45Z",
-   "summary": "Offspinner Todd Murphy to play first Test in Australia, coming in for legspinner Mitch Swepson Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing…",
+   "summary": "Off-spinner Todd Murphy to play first Test on home soil at MCG Josh Hazlewood and Jake Weatherald added to XI to face New Zealand Captain Pat Cummins and fellow star quick Josh…",
    "cat": "sports",
    "cats": [
     "sports"
@@ -4000,21 +4190,6 @@
    "lang": "en",
    "region": "world",
    "sub": "other"
-  },
-  {
-   "id": "https://sports.ndtv.com/cricket/yashasvi-jaiswal-slams-third-consecutive-unbeaten-century-as-mumbai-crush-hyderabad-12508449",
-   "title": "Ignored Yashasvi Jaiswal Slams Third Consecutive Unbeaten List A Century, Sends Another Reminder To BCCI Selectors",
-   "url": "https://sports.ndtv.com/cricket/yashasvi-jaiswal-slams-third-consecutive-unbeaten-century-as-mumbai-crush-hyderabad-12508449",
-   "source": "NDTV Sports",
-   "published": "2026-12-24T18:39:37Z",
-   "summary": "Yashasvi Jaiswal struck his third successive unbeaten hundred as Mumbai beat Hyderabad by seven wickets for their fifth straight win in a Vijay Hazare Trophy Group B match on…",
-   "cat": "sports",
-   "cats": [
-    "sports"
-   ],
-   "lang": "en",
-   "region": "world",
-   "sub": "cricket"
   },
   {
    "id": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
@@ -5492,21 +5667,6 @@
    "sub": "football"
   },
   {
-   "id": "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander",
-   "title": "How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty",
-   "url": "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander",
-   "source": "The Guardian",
-   "published": "2026-12-24T10:00:06Z",
-   "summary": "Oklahoma City looked poised to dominate the NBA for years. Their spectacular run of bad luck is a sobering reminder of the physical cost of today’s game The scariest thing about…",
-   "cat": "sports",
-   "cats": [
-    "sports"
-   ],
-   "lang": "en",
-   "region": "world",
-   "sub": "other"
-  },
-  {
    "id": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
    "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
    "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
@@ -5534,36 +5694,6 @@
    ],
    "lang": "ur",
    "region": "pk"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go?at_medium=RSS&at_campaign=rss",
-   "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-24T09:29:45Z",
-   "summary": "British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.",
-   "cat": "sports",
-   "cats": [
-    "sports"
-   ],
-   "lang": "en",
-   "region": "world",
-   "sub": "other"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/darts/articles/cwlyy2rq9djro?at_medium=RSS&at_campaign=rss",
-   "title": "How many seeds have been knocked out at World Darts Championship?",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cwlyy2rq9djro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-24T09:29:12Z",
-   "summary": "A look at how many seeded players have been eliminated in the early rounds of the 2027 World Darts Championship",
-   "cat": "sports",
-   "cats": [
-    "sports"
-   ],
-   "lang": "en",
-   "region": "world",
-   "sub": "other"
   },
   {
    "id": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
@@ -5698,21 +5828,6 @@
    ],
    "lang": "ur",
    "region": "pk",
-   "sub": "other"
-  },
-  {
-   "id": "https://www.cricinfo.com/ci/content/story/1568191.html?ex_cid=OTC-RSS",
-   "title": "Renshaw ruled out of Boxing Day Test; Carey, Cummins, Hazlewood have a workout",
-   "url": "https://www.cricinfo.com/ci/content/story/1568191.html?ex_cid=OTC-RSS",
-   "source": "ESPNcricinfo",
-   "published": "2026-12-24T08:47:03Z",
-   "summary": "Jake Weatherald is set for a recall after Renshaw's saw him sidelined for the Melbourne Test, but signs were promising for Alex Carey, Pat Cummins and Josh Hazlewood",
-   "cat": "sports",
-   "cats": [
-    "sports"
-   ],
-   "lang": "en",
-   "region": "world",
    "sub": "other"
   },
   {
@@ -7734,36 +7849,6 @@
    "region": "pk"
   },
   {
-   "id": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
-   "title": "Oxford given January transfer fee restriction",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-23T16:07:33Z",
-   "summary": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
-   "cat": "sports",
-   "cats": [
-    "sports"
-   ],
-   "lang": "en",
-   "region": "world",
-   "sub": "football"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/football/articles/cwp9959z0k28o?at_medium=RSS&at_campaign=rss",
-   "title": "O'Neill expects McGregor to be fit for Old Firm & wants Trusty to stay",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwp9959z0k28o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-23T16:00:36Z",
-   "summary": "Martin O'Neill says \"there's no reason to suggest\" Callum McGregor will not be fit to face Rangers as the manager states his desire for Auston Trusty to stay.",
-   "cat": "sports",
-   "cats": [
-    "sports"
-   ],
-   "lang": "en",
-   "region": "world",
-   "sub": "football"
-  },
-  {
    "id": "https://oilprice.com/Energy/Natural-Gas/Shell-Joins-BP-in-the-Push-to-Develop-Venezuelas-Offshore-Gas-Wealth.html",
    "title": "Shell Joins BP in the Push to Develop Venezuela’s Offshore Gas Wealth",
    "url": "https://oilprice.com/Energy/Natural-Gas/Shell-Joins-BP-in-the-Push-to-Develop-Venezuelas-Offshore-Gas-Wealth.html",
@@ -8181,20 +8266,6 @@
    "lang": "en",
    "region": "pk",
    "sub": "other"
-  },
-  {
-   "id": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-   "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-   "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-   "source": "CoinDesk",
-   "published": "2026-12-23T12:09:01Z",
-   "summary": "Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second.",
-   "cat": "crypto",
-   "cats": [
-    "crypto"
-   ],
-   "lang": "en",
-   "region": "world"
   },
   {
    "id": "https://www.arabnews.pk/sport/kuwaits-crown-prince-fifa-president-infantino-to-attend-saudi-super-cup-final-in-kuwait-3010856",
@@ -8726,21 +8797,6 @@
    "sub": "other"
   },
   {
-   "id": "https://tribune.com.pk/story/2647046/murphy-targets-boxing-day-test-return",
-   "title": "Murphy targets Boxing Day Test return",
-   "url": "https://tribune.com.pk/story/2647046/murphy-targets-boxing-day-test-return",
-   "source": "The Express Tribune",
-   "published": "2026-12-23T03:45:26Z",
-   "summary": "Recalled spinner eyes opportunity against New Zealand",
-   "cat": "sports",
-   "cats": [
-    "sports"
-   ],
-   "lang": "en",
-   "region": "pk",
-   "sub": "other"
-  },
-  {
    "id": "https://www.express.pk/story/2850808/the-price-of-gold-has-increased-in-both-global-and-local-markets-2850808",
    "title": "سونے کی عالمی اور مقامی مارکیٹوں میں قیمت بڑھ گئی",
    "url": "https://www.express.pk/story/2850808/the-price-of-gold-has-increased-in-both-global-and-local-markets-2850808",
@@ -9179,20 +9235,6 @@
    "sub": "other"
   },
   {
-   "id": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Redraws-Fukushima-Cleanup-Plan-as-2051-Deadline-Wobbles.html",
-   "title": "Japan Redraws Fukushima Cleanup Plan as 2051 Deadline Wobbles",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Redraws-Fukushima-Cleanup-Plan-as-2051-Deadline-Wobbles.html",
-   "source": "OilPrice.com",
-   "published": "2026-12-22T14:30:00Z",
-   "summary": "Japan will revise next summer the timeline for complete decommissioning of the damaged Fukushima nuclear power plant amid delays to the plan for removing the melted debris, the…",
-   "cat": "fuel",
-   "cats": [
-    "fuel"
-   ],
-   "lang": "en",
-   "region": "world"
-  },
-  {
    "id": "https://propakistani.pk/2026/12/22/reko-diq-production-may-get-delayed-beyond-2029-report/",
    "title": "Reko Diq Production May Get Delayed Beyond 2029: Report",
    "url": "https://propakistani.pk/2026/12/22/reko-diq-production-may-get-delayed-beyond-2029-report/",
@@ -9220,20 +9262,6 @@
    "lang": "ur",
    "region": "pk",
    "sub": "football"
-  },
-  {
-   "id": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Launches-Production-at-Giant-Arctic-Gas-Field.html",
-   "title": "Russia Launches Production at Giant Arctic Gas Field",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Launches-Production-at-Giant-Arctic-Gas-Field.html",
-   "source": "OilPrice.com",
-   "published": "2026-12-22T13:30:00Z",
-   "summary": "Russia has just launched production from a massive gas field in the Arctic, but output that was previously expected to feed a new pipeline to China will now be used for domestic…",
-   "cat": "fuel",
-   "cats": [
-    "fuel"
-   ],
-   "lang": "en",
-   "region": "world"
   },
   {
    "id": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
@@ -10008,20 +10036,6 @@
    "cat": "gold",
    "cats": [
     "gold"
-   ],
-   "lang": "ur",
-   "region": "pk"
-  },
-  {
-   "id": "https://urdu.arynews.tv/qatar-new-traffic-law-20-12-2026/",
-   "title": "قطر میں مقیم پاکستانی یہ جان لیں، ورنہ بھاری جرمانہ اور قید کی سزا ہو سکتی ہے",
-   "url": "https://urdu.arynews.tv/qatar-new-traffic-law-20-12-2026/",
-   "source": "ARY News Urdu",
-   "published": "2026-12-20T18:37:09Z",
-   "summary": "(20 دسمبر 2026): قطر میں نئے ٹریفک قانون کا اطلاق ہوگیا ہے، جس کے تحت سنگین خلاف ورزیوں پر 50 ہزار قطری ریال تک جرمانہ، 3 سال تک قید یا دونوں سزائیں ایک ساتھ دی جا سکتی ہیں۔ عرب…",
-   "cat": "currency",
-   "cats": [
-    "currency"
    ],
    "lang": "ur",
    "region": "pk"
@@ -11042,21 +11056,6 @@
    "region": "world"
   },
   {
-   "id": "https://www.arabnews.pk/sport/special-moment-san-francisco-49ers-host-middle-easts-biggest-youth-flag-football-tournament-in-dubai-3010242",
-   "title": "‘Special moment’: San Francisco 49ers host Middle East’s biggest youth Flag Football tournament in Dubai",
-   "url": "https://www.arabnews.pk/sport/special-moment-san-francisco-49ers-host-middle-easts-biggest-youth-flag-football-tournament-in-dubai-3010242",
-   "source": "Arab News Pakistan",
-   "published": "2026-12-17T06:41:03Z",
-   "summary": "The inaugural 49ers NextGen Flag Football Champions Trophy wrapped up in Dubai on Wednesday with San Francisco 49ers Chief Marketing Officer Stephanie Rogers calling the event a…",
-   "cat": "sports",
-   "cats": [
-    "sports"
-   ],
-   "lang": "en",
-   "region": "pk",
-   "sub": "football"
-  },
-  {
    "id": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
    "title": "Asian stock markets climb amid renewed faith in AI boom",
    "url": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
@@ -11356,20 +11355,6 @@
    ],
    "lang": "en",
    "region": "pk"
-  },
-  {
-   "id": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-   "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-   "source": "The Guardian",
-   "published": "2026-12-15T22:06:06Z",
-   "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email…",
-   "cat": "gold",
-   "cats": [
-    "gold"
-   ],
-   "lang": "en",
-   "region": "world"
   }
  ],
  "feeds": [
@@ -11496,7 +11481,7 @@
    "name": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "items": 28,
+   "items": 23,
    "error": ""
   },
   {
@@ -11594,7 +11579,7 @@
    "name": "BBC Sport",
    "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
    "ok": true,
-   "items": 32,
+   "items": 31,
    "error": ""
   },
   {
@@ -11657,7 +11642,7 @@
    "name": "BBC Sport",
    "url": "https://feeds.bbci.co.uk/sport/rss.xml",
    "ok": true,
-   "items": 75,
+   "items": 74,
    "error": ""
   },
   {
